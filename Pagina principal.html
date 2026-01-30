@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Principal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("QZ7PFCG5LZBJPNFEVHWXAJC7XI.avif");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.75); /* blanco semi transparente */
+            border-radius: 10px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .header div {
+            width: 120px;
+            height: 30px;
+            border-radius: 20px;
+            border: 2px solid black;
+        }
+
+        /* Sections */
+        .section {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Cuadros de imágenes semi transparentes */
+        .image-box {
+            flex: 1;
+            height: 180px;
+            border: 4px solid #FFD700;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            background-color: rgba(234, 234, 234, 0.7); /* transparencia */
+        }
+
+        .text-box {
+            flex: 1;
+        }
+
+        .paragraph {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        /* Líneas negras importantes semi transparentes */
+        .important-line {
+            background: rgba(0, 0, 0, 0.75); /* negro con transparencia */
+            color: white;
+            padding: 15px;
+            margin: 25px 0;
+            font-weight: bold;
+            text-align: center;
+            font-size: 18px;
+            border-radius: 6px;
+        }
+
+        /* Section 2 */
+        .double-images {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .double-images .image-box {
+            height: 150px;
+        }
+
+        /* Section 3 */
+        .big-image {
+            height: 220px;
+            margin-bottom: 10px;
+        }
+        .video-box {
+    flex: 1;
+    height: 220px;
+    border: 4px solid #FFD700;
+    background-color: rgba(234, 234, 234, 0.7);
+    overflow: hidden;
+}
+
+.video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: center;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div></div>
+        <div></div>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="section">
+        <div class="image-box" style="background-image: url('https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSn6F3AHcEXO60MgxSed1Wswwg-U6X6o--93q1QUdjq_fzomggUMgLfoERHxNaCJOB-y3sHsS_btYUrY_Exc5qpH284TKjO7Yd1hI9yP8EusC4Sw_9o0S5jCBdqCii1tQTYFNsBg-Wg&s=19');"></div>
+
+        <div class="text-box">
+            <p class="paragraph">
+                Kobe Bryant es una leyenda del baloncesto que inspira a millones de personas con su esfuerzo, disciplina y mentalidad ganadora.
+            </p>
+            <p class="paragraph">
+                A lo largo de su carrera logró grandes éxitos gracias a su dedicación constante.
+            </p>
+            <p class="paragraph">
+                Su historia demuestra que el talento necesita trabajo diario.
+            </p>
+        </div>
+    </div>
+
+    <div class="important-line">
+        La disciplina y el esfuerzo diario fueron la base del éxito de Kobe Bryant
+    </div>
+
+    <!-- Section 2 -->
+    <div class="double-images">
+        <div class="image-box" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYT-uIXMdEBhz3soXRGVZLPnstCh_cJXy54crZbdz3dudRqEySsfI1Y0pvzT9q2n0EuTskKnnRaKSAKeWIoVfd2iue1fZE1hyIMDYCos&s=10');"></div>
+
+        <div class="image-box" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAhWWiSDcoPBC78LAI4Ot86dfGlPV69AMKWg&s');"></div>
+    </div>
+
+    <div class="important-line">
+        Su mentalidad ganadora lo convirtió en un ejemplo dentro y fuera de la cancha
+    </div>
+
+    <!-- Section 3 -->
+    <div class="video-box">
+    <video autoplay muted loop>
+        <source src="Kobe.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+</div>
+
+
+    <p class="paragraph">
+        Kobe Bryant enseñó que rendirse nunca es una opción cuando se persiguen los sueños.
+    </p>
+
+    <div class="important-line">
+        Con compromiso, pasión y constancia se pueden alcanzar grandes metas
+    </div>
+
+</div>
+
+<script>
+    console.log("Transparencias aplicadas correctamente");
+</script>
+
+</body>
+</html>

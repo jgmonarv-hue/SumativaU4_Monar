@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boceto Escolar - Kobe Bryant</title>
+    <style>
+        /* Estilos Generales y Fondo */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: url('https://cdn.shopify.com/s/files/1/0549/5003/5517/files/kobe_bryant_los_angeles_lakers_brickhouse.png?v=1739213234') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Cuadro Central MÁS Transparente */
+        .main-container {
+            background-color: rgba(255, 255, 255, 0.7); /* Opacidad reducida al 70% */
+            width: 90%;
+            max-width: 950px;
+            margin: 40px auto;
+            border: 6px solid #552583; /* Borde Morado */
+            padding: 40px;
+            backdrop-filter: blur(5px); /* Suaviza el fondo para leer mejor */
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            border-radius: 15px;
+        }
+
+        /* Título */
+        h1 {
+            text-align: center;
+            color: #000;
+            text-transform: uppercase;
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        /* Barra Superior */
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #000;
+            padding-bottom: 15px;
+        }
+
+        .oval-tag {
+            border: 3px solid #552583;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.8);
+            margin-right: 15px;
+        }
+
+        .rect-img-top {
+            width: 180px;
+            height: 70px;
+            object-fit: cover;
+            border: 4px solid #FDB927; /* Borde Amarillo */
+        }
+
+        /* Layout de Dos Columnas */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+        }
+
+        /* Estilos de Texto y Líneas */
+        p {
+            line-height: 1.7;
+            color: #111;
+            font-weight: 500;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .thick-line {
+            height: 8px;
+            background: #000;
+            margin: 20px 0;
+            width: 70%;
+        }
+
+        img {
+            border: 5px solid #FDB927; /* Borde Amarillo */
+            width: 100%;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.2);
+        }
+
+        /* Columna Derecha */
+        .keywords-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .keyword-oval {
+            border: 3px solid #552583;
+            background: white;
+            color: #552583;
+            border-radius: 50px;
+            text-align: center;
+            padding: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .img-small { width: 70%; margin: 20px auto; }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>LOGROS DE KOBE BRYANT</h1>
+
+        <div class="top-bar">
+            <div style="display: flex;">
+                <div class="oval-tag">LAKERS</div>
+                <div class="oval-tag">MAMBA MENTALITY</div>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ12q3kk_niaUCj-JLoRXhTS_HXTs-fAwD9FA&s" class="rect-img-top">
+        </div>
+
+        <div class="content-grid">
+            
+            <div class="col-left">
+                <div class="thick-line"></div>
+                <p>
+                    A lo largo de su carrera, Kobe Bryant ha alcanzado logros muy importantes que lo convierten en una figura histórica del baloncesto. Ha ganado cinco campeonatos de la NBA gracias a su talento, disciplina y liderazgo en la cancha. 
+                </p>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiAeRyfhux1kDSUuB_JYi84Ge-QGJ-AXyigQ&s">
+                <p style="margin-top:20px;">
+                    También ha sido elegido más de 18 veces para el Juego de las Estrellas, demostrando su constancia y alto nivel durante muchos años.
+                </p>
+                <div class="thick-line" style="width: 100%;"></div>
+            </div>
+
+            <div class="col-right">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7-vW8put-rOq0ZMFcG88tsrfJxPf6rlVcYg&s">
+                
+                <div class="keywords-container">
+                    <div class="keyword-oval">Disciplina</div>
+                    <div class="keyword-oval">Liderazgo</div>
+                    <div class="keyword-oval">Inspiración</div>
+                </div>
+
+                <p style="font-size: 0.9rem;">
+                    Representó a su país logrando medallas olímpicas y dejando una fuerte influencia mundial.
+                </p>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ12q3kk_niaUCj-JLoRXhTS_HXTs-fAwD9FA&s" class="img-small">
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Interactividad básica para el estilo escolar
+        document.querySelectorAll('img').forEach(img => {
+            img.onmouseover = () => img.style.filter = "brightness(1.1)";
+            img.onmouseout = () => img.style.filter = "brightness(1)";
+        });
+    </script>
+</body>
+</html>
